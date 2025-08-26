@@ -1,0 +1,27 @@
+#Environment
+venv/
+
+#Config files
+*.config
+.env
+.env.local
+
+#Data
+data/
+*.csv
+*.xlsx
+*.xls
+*.json
+*.xml
+
+#Python
+__pycache__/
+
+#IDE
+.vscode/
+
+#Logs and dbs
+*.Logs
+*.sqlite
+*.db
+
